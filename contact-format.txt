@@ -1,0 +1,5 @@
+Student Contact Information
+
+Each student record can include:
+- Contact Number
+- Email Address
